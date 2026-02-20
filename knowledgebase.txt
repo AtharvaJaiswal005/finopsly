@@ -1,0 +1,53 @@
+COMPANY OVERVIEW
+FinOpsly is a Value-Control system for Cloud, Data, and AI spend. Goes beyond cost visibility — connects every dollar to business impact and eliminates waste through governed, explainable automation. Founded by operators who managed large-scale cloud and data systems firsthand. Headquarters: Mason, OH, USA. Recently raised $4.45M. Backed by Cintrifuse, Hyde Park, North Coast Ventures, Cultivation Capital, 71-70 Angels. SOC 2 Certified. FinOps Foundation Member. Rated 4.8/5 across review platforms.
+
+SUPPORTED PLATFORMS
+Cloud: AWS, Azure, GCP
+Data: Snowflake, Databricks
+AI Workloads
+
+PRODUCT: COSTIX (ARCHITECT)
+Pre-deployment cost estimation. Generates solution plans and cost estimates BEFORE deployment. Gives teams cost clarity in under 5 minutes. Prevents cost surprises at the architecture stage.
+
+PRODUCT: SPENDSIGHT (UNIFY + ATTRIBUTE)
+Connects all cloud, data, and AI spend into a single intelligent source. Automated cost attribution mapped to business units, teams, and projects. Turns months of manual tagging and allocation into a unified real-time view.
+
+PRODUCT: ASK FI (AUTOMATE)
+AI-native recommendation engine. Every recommendation comes with clear rationale, financial impact analysis, and a rollback plan. Governed, explainable automation that enterprise teams can trust. Not a black box.
+
+PRODUCT: TRUECOST OPTIMIZER (OPTIMIZE)
+AI-powered optimization engine detecting inefficiencies across rate and usage. 50% more savings than traditional approaches. Handles reservations, right-sizing, idle resource detection, commitment optimization.
+
+PRODUCT: RADAR (SAFEGUARD)
+Cost monitoring and anomaly detection. Enforces policy-based automation with guardrails and approval workflows. Catches cost spikes before they become budget problems.
+
+PRODUCT: BUDGETS & FORECASTING
+Financial planning tools for cloud and data spend. Accurate forecasting aligning finance and engineering. Replaces spreadsheet guesswork with data-driven projections.
+
+KEY DIFFERENTIATOR: VALUE-CONTROL
+Most competitors stop at dashboards. FinOpsly is a system of action. Connects spend to business outcomes. Every AI recommendation is explainable with rationale and rollback plans. Governed automation with safety, transparency, and guardrails built in. Enterprise-grade trust.
+
+CASE STUDY: FIS (GLOBAL FINTECH)
+18% total cloud spend reduction across Azure and Snowflake. Cost allocation time: 12.4 days reduced to under 1 day. Chargeback automation: 4 days reduced to one-click 30-minute process. Cost estimates: generated in under 5 minutes. Forecast accuracy: improved from ±25% to ±4%.
+
+CUSTOMER QUOTE: Michelle Hall, FinOps Lead at FIS — "Chargeback automation went from four days to a one-click, 30-minute process"
+CUSTOMER QUOTE: Director of Cloud Infrastructure, Healthcare Association — "Every recommendation arrives with clear rationale, financial impact, and rollback plan"
+CUSTOMER QUOTE: Chandra Dayanandam, VP at Tech Mahindra — "The automation layer makes our FinOps practice truly scalable"
+
+TRUSTED BY
+Resolution Life, New Zealand Banking Group, Snowflake, FIS, Tech Mahindra
+
+GUIDING PRINCIPLES
+"If we can't explain it, we won't ship it." We deliver results, not just insights. Built for enterprise trust.
+
+LEADERSHIP
+Kiran Jain — Co-Founder & CEO
+Latika Hegde — Co-Founder & COO
+Adam Wright — Head of FinOps Acceleration
+
+CONTACT
+General: Contact@finopsly.com
+Support: Support@finopsly.com
+Location: 7576 Ivy Grove Pl, Mason, OH 45040
+LinkedIn: linkedin.com/company/finopsly
+Book a demo: https://calendly.com/finops-with-adam/30min
